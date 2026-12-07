@@ -15,3 +15,6 @@ jobs:
 
       - name: Check Linux Version
         run: uname -a
+      
+      - name: Check Current Directory
+        run: pwd
